@@ -2,6 +2,12 @@
 
 **Help [translate](TRANSLATIONS.md) this guide!**
 
+> Attribution notice: This repository is publicly mirrored at `pixelgeo/system-design-primer` from the original work by Donne Martin.
+> Source: `https://github.com/donnemartin/system-design-primer`
+> License: `CC BY 4.0` (`LICENSE.txt`)
+> Local additions in this mirror are limited to attribution and repository metadata notes such as `NOTICE.md`.
+> No endorsement by the original author is implied.
+
 # The System Design Primer
 
 <p align="center">
